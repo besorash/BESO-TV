@@ -3,8 +3,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.28.ipk"><img src="https://img.shields.io/badge/Download-LG%20TV-8B6CFF?style=for-the-badge&logo=lg&logoColor=white" alt="Download for LG TV"></a>
-  <a href="https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.24.apk"><img src="https://img.shields.io/badge/Download-Android-8B6CFF?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
+  <a href="https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.29.zip"><img src="https://img.shields.io/badge/Download-LG%20TV-8B6CFF?style=for-the-badge&logo=lg&logoColor=white" alt="Download for LG TV"></a>
+  <a href="https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.25.apk"><img src="https://img.shields.io/badge/Download-Android-8B6CFF?style=for-the-badge&logo=android&logoColor=white" alt="Download for Android"></a>
   <a href="https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Windows-2.0.59-Setup.exe"><img src="https://img.shields.io/badge/Download-Windows-8B6CFF?style=for-the-badge&logo=windows&logoColor=white" alt="Download for Windows"></a>
   <img src="https://img.shields.io/badge/Downloader%20code-7089697-F26A00?style=for-the-badge&logo=android&logoColor=white" alt="Downloader code 7089697">
 </p>
@@ -32,11 +32,11 @@ Watching at home is scattered: films on a personal server, series and anime in o
 
 | Screen | Made for | Version | Download |
 |---|---|---|---|
-| **LG Smart TV** (webOS) | The remote. A native engine keeps it smooth, even on modest sets. | `0.1.28` | [IPK · 24 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.28.ipk) ¹ |
-| **Android Tablet and TV** | The finger on the tablet, the remote on Android TV boxes. One app for both. | `0.1.24` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.24.apk)<br>Downloader code **`7089697`** ² |
+| **LG Smart TV** (webOS) | The remote. A native engine keeps it smooth, even on modest sets. | `0.1.29` | [ZIP · 24 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.29.zip) ¹ |
+| **Android Tablet and TV** | The finger on the tablet, the remote on Android TV boxes. One app for both. | `0.1.25` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.25.apk)<br>Downloader code **`7089697`** ² |
 | **Windows PC** | Mouse and keyboard, a window or the full screen, its own high-quality video player. | `2.0.59` | [EXE · 134 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Windows-2.0.59-Setup.exe) |
 
-<sub>¹ Installed with the TV in LG Developer Mode: **[how to install on LG, step by step](https://beso-tv.pages.dev/install-lg)**. ² On an Android TV box, open the orange <b>Downloader</b> app and type <code>7089697</code>.</sub>
+<sub>¹ The zip holds BESO TV and BESO Trailer (for better, more complete trailers, install both). Installed with the TV in LG Developer Mode: **[how to install on LG, step by step](https://beso-tv.pages.dev/install-lg)**. ² On an Android TV box, open the orange <b>Downloader</b> app and type <code>7089697</code>.</sub>
 
 ## The look: Simplicity
 
@@ -94,11 +94,11 @@ A finished product, ready to carry your name. BESO TV is released and in daily u
 
 | الشاشة | مصمّم لـ | الإصدار | التحميل |
 |---|---|---|---|
-| **تلفزيون LG الذكي** | الريموت، بمحرك أصلي سلس حتى على التلفزيونات البسيطة. | `0.1.28` | [IPK · 24 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.28.ipk) ¹ |
-| **أندرويد: الجهاز اللوحي والتلفزيون** | الإصبع على الجهاز اللوحي، والريموت على أجهزة أندرويد تي في. | `0.1.24` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.24.apk)<br>كود Downloader ‏**`7089697`** ² |
+| **تلفزيون LG الذكي** | الريموت، بمحرك أصلي سلس حتى على التلفزيونات البسيطة. | `0.1.29` | [ZIP · 24 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-LG-0.1.29.zip) ¹ |
+| **أندرويد: الجهاز اللوحي والتلفزيون** | الإصبع على الجهاز اللوحي، والريموت على أجهزة أندرويد تي في. | `0.1.25` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.25.apk)<br>كود Downloader ‏**`7089697`** ² |
 | **كمبيوتر ويندوز** | الماوس ولوحة المفاتيح، مع مشغّل فيديو عالي الجودة خاص به. | `2.0.59` | [EXE · 134 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Windows-2.0.59-Setup.exe) |
 
-<sub>¹ يُثبَّت والتلفزيون على وضع المطوّر من LG: **[طريقة التثبيت على LG خطوة بخطوة](https://beso-tv.pages.dev/install-lg?lang=ar)**. ² على جهاز أندرويد تي في، افتح تطبيق <b>Downloader</b> البرتقالي واكتب <code>7089697</code>.</sub>
+<sub>¹ الملف المضغوط فيه بيسو تي في وبيسو ترايلر (لتعمل الإعلانات بشكل أفضل وأدق، ثبّت الاثنين). يُثبَّت والتلفزيون على وضع المطوّر من LG: **[طريقة التثبيت على LG خطوة بخطوة](https://beso-tv.pages.dev/install-lg?lang=ar)**. ² على جهاز أندرويد تي في، افتح تطبيق <b>Downloader</b> البرتقالي واكتب <code>7089697</code>.</sub>
 
 **المزايا:** إعلانات فورية · ترجمة ترتّب نفسها (العربية أولاً) · أفضل صورة يتحملها الاتصال من 4K وتنزل بدون توقف · بروفايلات لكل البيت برقم سري اختياري · البث المباشر عبر Twitch (وقريباً Kick و IPTV) · أفلام كمبيوتر العائلة على التلفزيون · المشاهدة الجماعية بين البيوت · صفحة لكل مزاج و23 تصنيفاً · العربية والإنجليزية بواجهة معكوسة بالكامل.
 
