@@ -36,7 +36,7 @@ Watching at home is scattered: films on a personal server, series and anime in o
 | **Android Tablet and TV** | The finger on the tablet, the remote on Android TV boxes. One app for both. | `0.1.24` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.24.apk)<br>Downloader code **`7089697`** ² |
 | **Windows PC** | Mouse and keyboard, a window or the full screen, its own high-quality video player. | `2.0.59` | [EXE · 134 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Windows-2.0.59-Setup.exe) |
 
-<sub>¹ Installed with the TV in LG Developer Mode. ² On an Android TV box, open the orange <b>Downloader</b> app and type <code>7089697</code>.</sub>
+<sub>¹ Installed with the TV in LG Developer Mode: **[how to install on LG, step by step](https://beso-tv.pages.dev/install-lg)**. ² On an Android TV box, open the orange <b>Downloader</b> app and type <code>7089697</code>.</sub>
 
 ## The look: Simplicity
 
@@ -98,7 +98,7 @@ A finished product, ready to carry your name. BESO TV is released and in daily u
 | **أندرويد: الجهاز اللوحي والتلفزيون** | الإصبع على الجهاز اللوحي، والريموت على أجهزة أندرويد تي في. | `0.1.24` | [APK · 49 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Android-0.1.24.apk)<br>كود Downloader ‏**`7089697`** ² |
 | **كمبيوتر ويندوز** | الماوس ولوحة المفاتيح، مع مشغّل فيديو عالي الجودة خاص به. | `2.0.59` | [EXE · 134 MB](https://github.com/besorash/BESO-TV/releases/latest/download/BESO-TV-Windows-2.0.59-Setup.exe) |
 
-<sub>¹ يُثبَّت والتلفزيون على وضع المطوّر من LG. ² على جهاز أندرويد تي في، افتح تطبيق <b>Downloader</b> البرتقالي واكتب <code>7089697</code>.</sub>
+<sub>¹ يُثبَّت والتلفزيون على وضع المطوّر من LG: **[طريقة التثبيت على LG خطوة بخطوة](https://beso-tv.pages.dev/install-lg?lang=ar)**. ² على جهاز أندرويد تي في، افتح تطبيق <b>Downloader</b> البرتقالي واكتب <code>7089697</code>.</sub>
 
 **المزايا:** إعلانات فورية · ترجمة ترتّب نفسها (العربية أولاً) · أفضل صورة يتحملها الاتصال من 4K وتنزل بدون توقف · بروفايلات لكل البيت برقم سري اختياري · البث المباشر عبر Twitch (وقريباً Kick و IPTV) · أفلام كمبيوتر العائلة على التلفزيون · المشاهدة الجماعية بين البيوت · صفحة لكل مزاج و23 تصنيفاً · العربية والإنجليزية بواجهة معكوسة بالكامل.
 
